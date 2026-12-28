@@ -118,6 +118,9 @@ Full findings and recommendations are contained in the Audit Report.
 
 ## License
 
-The audit report and supporting documents are © Eticas Foundation. The public dataset and analysis code are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for research and accountability purposes. Attribution required: *Eticas Foundation / A11 – Initiative for Economic and Social Rights*.
+The audit report and supporting documents are © Eticas Foundation.
+
+- **Dataset and figures:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), in `LICENSE-CC-BY-4.0`. Attribution required: *Eticas Foundation / A11 – Initiative for Economic and Social Rights*.
+- **Code in the analysis notebook:** MIT, in `LICENSE-MIT`.
 
 The public dataset is derived from case records shared by A11 under a confidentiality agreement. Do not attempt to re-identify individuals.
