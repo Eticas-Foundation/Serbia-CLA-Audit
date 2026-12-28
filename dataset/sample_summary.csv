@@ -1,0 +1,14 @@
+characteristic,group,cases
+gender,Female,8
+gender,Male,7
+age,Under 35,5
+age,35 to 49,6
+age,50 and over,4
+household_size,1 to 3,6
+household_size,4 to 5,3
+household_size,6 or more,6
+work_status,Seasonal work,6
+work_status,Informal work,5
+work_status,Not in work,4
+location,Belgrade,7
+location,Other municipalities,8

@@ -1,0 +1,16 @@
+case,exclusion_category_vehicle,exclusion_category_income_misclassification,exclusion_category_seasonal_work,exclusion_without_written_decision
+case_01,False,False,True,False
+case_02,False,False,True,False
+case_03,False,False,True,False
+case_04,False,False,True,True
+case_05,False,False,True,True
+case_06,False,False,True,True
+case_07,False,True,False,False
+case_08,False,True,False,False
+case_09,False,True,False,False
+case_10,False,True,False,False
+case_11,False,True,False,False
+case_12,True,False,False,False
+case_13,True,False,False,False
+case_14,True,True,False,False
+case_15,True,True,False,False
